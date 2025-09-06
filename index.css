@@ -1,0 +1,115 @@
+body {
+    background-color: aquamarine;
+    font-family: "Source Sans 3", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    margin: 0;
+    line-height: 100%;
+}
+
+.container {
+    width: 375px;
+    background-color: #EDEDED;
+    margin: 0 auto;
+}
+
+/* Navigation */
+
+nav {
+    padding: 0 16px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    border-bottom: 1px solid #C6C6C6;
+    height: 66px;
+    align-items: center;
+}
+
+.logo {
+    height: 54px;
+}
+
+.avatar-user {
+    width: 34px;
+    height: 34px;
+    border-radius: 34px;
+}
+
+/* Post */
+.post {
+    background-color: #fff;
+    margin-bottom: 24px;
+}
+
+.user-info,
+.post-description {
+    padding: 10px;
+}
+
+.user-info {
+    display: flex;
+    gap: 8px;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.user-name {
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 16px;
+}
+
+.location {
+    font-size: 12px;
+    line-height: 15px;
+}
+
+.post-artwork {
+    width: 100%;
+}
+
+.post-actions {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.post-action {
+    border: none;
+    background-color: #fff;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.post-action img {
+    width: 20px;
+    height: 20px;
+}
+
+.post-text {
+    font-size: 13px;
+}
+
+.like-count {
+    margin-bottom: 12px;
+}
+
+.comment {
+    margin-bottom: 6px;
+}
